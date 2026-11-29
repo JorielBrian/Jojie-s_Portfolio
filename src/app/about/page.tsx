@@ -1,3 +1,4 @@
+import Image from "next/image";
 import PageHeading from "../../components/PageHeading";
 import { data } from "../../data/portfolio";
 
@@ -14,11 +15,23 @@ export default function About() {
       />
 
       <section className="grid gap-10 md:grid-cols-[minmax(0,1.35fr)_minmax(260px,0.65fr)] md:gap-16">
-        <div>
+        <div className="flex flex-col gap-8 sm:flex-row sm:items-center">
+          <div className="relative mx-auto aspect-square w-full max-w-48 shrink-0 overflow-hidden rounded-full border border-(--line) bg-(--surface) sm:mx-0">
+            <Image
+              src="/profile.jpg"
+              alt="Portrait of Jojie Compacion"
+              fill
+              priority
+              sizes="(max-width: 640px) 192px, 192px"
+              className="object-cover"
+            />
+          </div>
+          <div>
           <p className="mb-5 text-xs font-semibold uppercase tracking-[0.2em] accent">
             Career objective
           </p>
           <p className="text-base leading-relaxed sm:text-lg">{about.objective}</p>
+          </div>
         </div>
 
         <aside className="card h-fit p-6 sm:p-7" aria-label="Profile details">
