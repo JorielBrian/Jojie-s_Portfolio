@@ -1,37 +1,47 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Jojie's Portfolio
 
-## Getting Started
+A personal portfolio website built with Next.js, React, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## Local development
+
+Requirements: Node.js and npm.
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Available commands
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run lint` | Run ESLint |
+| `npx tsc --noEmit` | Check TypeScript types |
+| `npm run build` | Create a production build |
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app/` — App Router pages, layout, and global styles
+- `src/components/` — Shared UI components
+- `src/data/portfolio.ts` — Centralized portfolio content
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Updating portfolio content
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit `src/data/portfolio.ts` to update the profile, biography, education, timeline, skills, projects, email address, and social links. Keep the data accurate and verify every external URL before publishing or sharing the site.
 
-## Deploy on Vercel
+**Important:** The current portfolio data contains sample names, contact details, schools, experience, projects, and `example.com` links. The portfolio owner must replace or confirm these values. Do not treat sample content as verified personal information.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Quality checks
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# Jojie-s_Portfolio
+Run these from the repository root before considering the code ready:
+
+```bash
+npm run lint
+npx tsc --noEmit
+npm run build
+```
+
+This repository is maintained as a source-code project. No hosting or deployment workflow is configured here.
