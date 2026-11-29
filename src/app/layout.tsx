@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Header from "../components/Header";
+import Footer from "../components/Footer";
 import "./globals.css";
 import "./theme.css";
 import { data } from "../data/portfolio";
@@ -28,7 +30,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="flex min-h-screen flex-col">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-(--accent) focus:px-4 focus:py-3 focus:font-semibold focus:text-(--accent-ink)"
+        >
+          Skip to main content
+        </a>
+        <Header />
+        <main id="main-content" className="min-w-0 flex-1" tabIndex={-1}>
+          {children}
+        </main>
+        <Footer />
+      </body>
     </html>
   );
 }
