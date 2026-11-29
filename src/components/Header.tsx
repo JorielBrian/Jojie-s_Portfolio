@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { data } from "../../public/data";
+import { data } from "../data/portfolio";
 
 const links = [
   { href: "/about", label: "About" },
