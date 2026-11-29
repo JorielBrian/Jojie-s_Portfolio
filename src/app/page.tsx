@@ -3,6 +3,7 @@ import { data } from "../data/portfolio";
 
 export default function Home() {
   const { person, education } = data;
+  const displayName = person.name.replace(" G.", "");
 
   return (
     <>
@@ -14,8 +15,8 @@ export default function Home() {
           </p>
 
           <h1 className="max-w-3xl text-6xl font-bold leading-[0.98] tracking-[-0.06em] sm:text-7xl lg:text-8xl">
-            {person.name.split(" ")[0]}
-            <span className="block accent">{person.name.split(" ").slice(1).join(" ")}</span>
+            {displayName.split(" ")[0]}
+            <span className="block accent">{displayName.split(" ").slice(1).join(" ")}</span>
           </h1>
 
           <p className="muted mt-8 max-w-xl text-lg leading-relaxed sm:text-xl">
