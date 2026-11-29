@@ -8,7 +8,7 @@ import { data } from "../data/portfolio";
 const links = [
   { href: "/about", label: "About" },
   { href: "/skills", label: "Skills" },
-  { href: "/projects", label: "Projects" },
+  // { href: "/projects", label: "Projects" },
   { href: "/contact", label: "Contact" },
 ];
 
@@ -25,7 +25,7 @@ export default function Header() {
   }
 
   return (
-    <header className="sticky top-0 z-20 border-b border-[var(--line)] bg-[var(--bg)]/90 backdrop-blur">
+    <header className="sticky top-0 z-20 border-b border-(--line) bg-background/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
         <Link
           href="/"
@@ -39,7 +39,7 @@ export default function Header() {
         <button
           ref={menuButtonRef}
           type="button"
-          className="inline-flex shrink-0 items-center justify-center rounded-lg border border-[var(--line)] px-3 py-2 text-sm font-medium transition-colors hover:text-[var(--accent)] md:hidden"
+          className="inline-flex shrink-0 items-center justify-center rounded-lg border border-(--line) px-3 py-2 text-sm font-medium transition-colors hover:text-(--accent) md:hidden"
           aria-expanded={open}
           aria-controls="primary-navigation"
           aria-label={open ? "Close navigation menu" : "Open navigation menu"}
@@ -52,7 +52,7 @@ export default function Header() {
           id="primary-navigation"
           aria-label="Primary navigation"
           onKeyDown={handleNavigationKeyDown}
-          className={`${open ? "flex" : "hidden"} absolute left-0 right-0 top-full flex-col gap-1 border-b border-[var(--line)] bg-[var(--bg)] px-5 py-3 md:static md:flex md:flex-row md:gap-6 md:border-0 md:bg-transparent md:p-0`}
+          className={`${open ? "flex" : "hidden"} absolute left-0 right-0 top-full flex-col gap-1 border-b border-(--line) bg-background px-5 py-3 md:static md:flex md:flex-row md:gap-6 md:border-0 md:bg-transparent md:p-0`}
         >
           {links.map((link) => {
             const active = pathname === link.href;
@@ -62,7 +62,7 @@ export default function Header() {
                 href={link.href}
                 onClick={() => setOpen(false)}
                 aria-current={active ? "page" : undefined}
-                className={`py-2 transition-colors hover:text-[var(--accent)] md:py-1 ${active ? "accent font-semibold" : "muted"}`}
+                className={`py-2 transition-colors hover:text-(--accent) md:py-1 ${active ? "accent font-semibold" : "muted"}`}
               >
                 {link.label}
               </Link>

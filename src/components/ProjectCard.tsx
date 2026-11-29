@@ -18,7 +18,7 @@ export default function ProjectCard({ p }: { p: Project }) {
           href={p.repo}
           target="_blank"
           rel="noopener noreferrer"
-          className="hover:text-[var(--accent)]"
+          className="hover:text-(--accent)"
         >
           Source code for {p.title}
         </a>

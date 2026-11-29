@@ -22,7 +22,7 @@ export default function ProjectsGrid({ projects }: { projects: Project[] }) {
     <section aria-label="Project collection">
       <div className="mb-7 flex flex-wrap items-center justify-between gap-4">
         <p className="text-sm muted" aria-live="polite">
-          Showing <span className="font-semibold text-(--text)">{shown.length}</span>
+          Showing <span className="font-semibold text-foreground">{shown.length}</span>
           {" "}of {projects.length} projects
         </p>
         <div className="flex flex-wrap gap-2" role="group" aria-label="Filter projects by category">
@@ -32,7 +32,7 @@ export default function ProjectsGrid({ projects }: { projects: Project[] }) {
               type="button"
               onClick={() => setActive(category)}
               aria-pressed={active === category}
-              className={`btn ${active === category ? "btn-primary" : "btn-ghost"} !px-3.5 !py-1.5 text-sm`}
+              className={`btn ${active === category ? "btn-primary" : "btn-ghost"} px-3.5 py-1.5 text-sm`}
             >
               {category}
             </button>
