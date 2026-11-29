@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { data } from "../data/portfolio";
 
@@ -38,7 +39,18 @@ export default function Home() {
           </div>
         </div>
 
-        <aside className="card relative self-center p-6 sm:p-7" aria-label="Academic profile">
+        <div className="relative z-10 flex flex-col gap-6">
+          <div className="relative mx-auto aspect-square w-full max-w-sm overflow-hidden rounded-2xl border border-(--line) bg-(--surface)">
+            <Image
+              src="/profile.jpg"
+              alt="Portrait of Jojie Compacion"
+              fill
+              priority
+              sizes="(max-width: 768px) 100vw, 35vw"
+              className="object-cover"
+            />
+          </div>
+          <aside className="card relative self-center p-6 sm:p-7" aria-label="Academic profile">
           <p className="mb-7 text-xs font-semibold uppercase tracking-[0.18em] muted">
             Academic profile
           </p>
@@ -50,7 +62,8 @@ export default function Home() {
             </p>
             <p className="text-sm leading-relaxed">{data.about.objective}</p>
           </div>
-        </aside>
+          </aside>
+        </div>
 
         <div
           className="pointer-events-none absolute -right-28 -top-24 -z-0 h-80 w-80 rounded-full border border-(--line) sm:-right-16 sm:top-0"
