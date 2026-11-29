@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ProjectCard from "../components/ProjectCard";
-import { data } from "../../public/data";
+import { data } from "../data/portfolio";
 
 export default function Home() {
   const { person, projects } = data;
