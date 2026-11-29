@@ -66,11 +66,11 @@ export default function Home() {
         </div>
 
         <div
-          className="pointer-events-none absolute -right-28 -top-24 -z-0 h-80 w-80 rounded-full border border-(--line) sm:-right-16 sm:top-0"
+          className="pointer-events-none absolute -right-28 -top-24 z-0 h-80 w-80 rounded-full border border-(--line) sm:-right-16 sm:top-0"
           aria-hidden="true"
         />
         <div
-          className="pointer-events-none absolute -right-12 -top-8 -z-0 h-48 w-48 rounded-full border border-(--line)"
+          className="pointer-events-none absolute -right-12 -top-8 z-0 h-48 w-48 rounded-full border border-(--line)"
           aria-hidden="true"
         />
       </section>
