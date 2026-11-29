@@ -1,4 +1,5 @@
 import PageHeading from "../../components/PageHeading";
+import { data } from "../../data/portfolio";
 
 export const metadata = { title: "Skills" };
 
@@ -7,12 +8,24 @@ export default function Skills() {
     <div className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
       <PageHeading
         title="Skills."
-        intro="No technical skills were listed in the source CV, so this section is not populated with unverified information."
+        intro="Technologies and tools included in my skill set."
       />
-      <section className="card p-6 sm:p-8" aria-label="Skills information">
-        <p className="leading-relaxed">
-          Skills will be added when they are confirmed by the portfolio owner.
-        </p>
+      <section className="grid gap-5 sm:grid-cols-2" aria-label="Technical skills">
+        {data.skills.map((group) => (
+          <div key={group.group} className="card p-6 sm:p-8">
+            <h2 className="mb-5 text-xl font-semibold">{group.group}</h2>
+            <ul className="flex flex-wrap gap-2">
+              {group.items.map((skill) => (
+                <li
+                  key={skill.name}
+                  className="rounded-full border border-(--line) px-4 py-2 text-sm"
+                >
+                  {skill.name}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </section>
     </div>
   );
