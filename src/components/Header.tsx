@@ -39,7 +39,7 @@ export default function Header() {
         <button
           ref={menuButtonRef}
           type="button"
-          className="btn btn-ghost shrink-0 md:hidden"
+          className="inline-flex shrink-0 items-center justify-center rounded-lg border border-[var(--line)] px-3 py-2 text-sm font-medium transition-colors hover:text-[var(--accent)] md:hidden"
           aria-expanded={open}
           aria-controls="primary-navigation"
           aria-label={open ? "Close navigation menu" : "Open navigation menu"}
