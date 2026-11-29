@@ -40,7 +40,7 @@ export default function Home() {
         </div>
 
         <div className="relative z-10 flex flex-col gap-6">
-          <div className="relative mx-auto aspect-square w-full max-w-sm overflow-hidden rounded-2xl border border-(--line) bg-(--surface)">
+          <div className="relative mx-auto aspect-square w-full max-w-[16rem] overflow-hidden rounded-full border border-(--line) bg-(--surface) sm:max-w-[18rem]">
             <Image
               src="/profile.jpg"
               alt="Portrait of Jojie Compacion"
