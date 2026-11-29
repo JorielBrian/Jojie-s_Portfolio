@@ -6,6 +6,8 @@
   --muted: #a1a1a1;
   --accent: #ff7a1a;
   --accent-ink: #1a0c00;
+  --font-body: var(--font-geist-sans);
+  --font-display: var(--font-geist-sans);
 }
 
 html { scroll-behavior: smooth; }
