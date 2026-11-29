@@ -11,7 +11,7 @@ export default function Projects() {
       />
       <section className="card p-6 sm:p-8" aria-label="Projects information">
         <p className="leading-relaxed">
-          No projects were listed in the source CV. This section has been cleared rather than displaying sample or unverified work.
+          No Projects Yet
         </p>
       </section>
     </div>
