@@ -1,6 +1,3 @@
-// Verified portfolio information transcribed from Jojie's CV.
-// Skills were supplied by the portfolio owner; no proficiency levels are stated.
-
 export type SkillLevel = "comfortable" | "learning";
 
 export type Project = {
