@@ -25,7 +25,7 @@ export default function Home() {
           </p>
           <dl className="space-y-4">
             {person.now.map((n) => (
-              <div key={n.label} className="border-t border-[var(--line)] pt-3">
+              <div key={n.label} className="border-t border-(--line) pt-3">
                 <dt className="muted text-sm">{n.label}</dt>
                 <dd>{n.value}</dd>
               </div>
