@@ -1,10 +1,8 @@
 import Link from "next/link";
-import ProjectCard from "../components/ProjectCard";
 import { data } from "../data/portfolio";
 
 export default function Home() {
-  const { person, projects } = data;
-  const featured = projects.filter((project) => project.featured);
+  const { person, education } = data;
 
   return (
     <>
@@ -25,53 +23,31 @@ export default function Home() {
           </p>
 
           <div className="mt-9 flex flex-wrap gap-3">
-            <Link href="/projects" className="btn btn-primary">
-              Explore my work <span aria-hidden="true">↗</span>
+            <Link href="/about" className="btn btn-primary">
+              View my background <span aria-hidden="true">↗</span>
             </Link>
             <Link href="/contact" className="btn btn-ghost">
-              Get in touch
+              Contact me
             </Link>
           </div>
 
           <div className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 border-t border-(--line) pt-5 text-sm muted">
             <span>{person.location}</span>
-            <span>{featured.length.toString().padStart(2, "0")} featured projects</span>
-            <Link href="/about" className="hover:text-(--text) hover:underline">
-              More about me <span aria-hidden="true">→</span>
-            </Link>
+            <span>{education[0].period} · {education[0].status}</span>
           </div>
         </div>
 
-        <aside className="card relative self-center p-6 sm:p-7" aria-label="Current status and focus">
-          <div className="mb-7 flex items-center justify-between gap-3">
-            <span className="text-xs font-semibold uppercase tracking-[0.18em] muted">
-              Current status
-            </span>
-            <span className="tag tag-on">
-              <span className="dot dot-on" aria-hidden="true" />
-              Available
-            </span>
-          </div>
-
-          <p className="text-2xl font-semibold leading-snug">{person.available}</p>
-
+        <aside className="card relative self-center p-6 sm:p-7" aria-label="Academic profile">
+          <p className="mb-7 text-xs font-semibold uppercase tracking-[0.18em] muted">
+            Academic profile
+          </p>
+          <p className="text-2xl font-semibold leading-snug">{education[0].program}</p>
+          <p className="muted mt-3 leading-relaxed">{education[0].school}</p>
           <div className="mt-8 border-t border-(--line) pt-5">
-            <p className="mb-5 text-xs font-semibold uppercase tracking-[0.18em] muted">
-              What I’m focused on
+            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] muted">
+              Career objective
             </p>
-            <dl className="space-y-5">
-              {person.now.map((item, index) => (
-                <div key={item.label} className="grid grid-cols-[2rem_1fr] gap-3">
-                  <span className="pt-0.5 text-xs tabular-nums accent">
-                    0{index + 1}
-                  </span>
-                  <div>
-                    <dt className="text-sm font-semibold">{item.label}</dt>
-                    <dd className="muted mt-1 text-sm leading-relaxed">{item.value}</dd>
-                  </div>
-                </div>
-              ))}
-            </dl>
+            <p className="text-sm leading-relaxed">{data.about.objective}</p>
           </div>
         </aside>
 
@@ -87,47 +63,19 @@ export default function Home() {
 
       <section className="border-t border-(--line) bg-(--surface)/40">
         <div className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
-          <div className="mb-9 flex flex-wrap items-end justify-between gap-4">
+          <div className="flex flex-col gap-6 rounded-2xl border border-(--line) p-7 sm:flex-row sm:items-center sm:justify-between sm:p-10">
             <div>
               <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] accent">
-                A few things I’ve made
+                Academic background
               </p>
-              <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
-                Selected projects<span className="accent">.</span>
+              <h2 className="max-w-xl text-3xl font-bold tracking-tight sm:text-4xl">
+                Explore my education and achievements.
               </h2>
             </div>
-            <Link href="/projects" className="text-sm font-semibold accent hover:underline">
-              View all projects <span aria-hidden="true">↗</span>
+            <Link href="/about" className="btn btn-primary shrink-0">
+              Learn more <span aria-hidden="true">↗</span>
             </Link>
           </div>
-
-          {featured.length > 0 ? (
-            <div className="grid gap-5 md:grid-cols-3">
-              {featured.map((project) => (
-                <ProjectCard key={project.slug} p={project} />
-              ))}
-            </div>
-          ) : (
-            <p className="muted rounded-xl border border-dashed border-(--line) p-6">
-              Projects will be added here soon.
-            </p>
-          )}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-6xl px-5 py-16 sm:py-20">
-        <div className="flex flex-col gap-6 rounded-2xl border border-(--line) p-7 sm:flex-row sm:items-center sm:justify-between sm:p-10">
-          <div>
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] accent">
-              Have a project in mind?
-            </p>
-            <h2 className="max-w-xl text-3xl font-bold tracking-tight sm:text-4xl">
-              Let’s make something useful.
-            </h2>
-          </div>
-          <Link href="/contact" className="btn btn-primary shrink-0">
-            Start a conversation <span aria-hidden="true">↗</span>
-          </Link>
         </div>
       </section>
     </>
