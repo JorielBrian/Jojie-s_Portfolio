@@ -1,6 +1,6 @@
 import PageHeading from "../../components/PageHeading";
 import ContactForm from "../../components/ContactForm";
-import { data } from "../../../public/data";
+import { data } from "../../data/portfolio";
 
 export const metadata = { title: "Contact" };
 
