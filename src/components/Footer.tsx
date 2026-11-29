@@ -1,4 +1,4 @@
-import { data } from "../../public/data";
+import { data } from "../data/portfolio";
 
 export default function Footer() {
   return (
