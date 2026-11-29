@@ -30,9 +30,9 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Updating portfolio content
 
-Edit `src/data/portfolio.ts` to update the profile, biography, education, timeline, skills, projects, email address, and social links. Keep the data accurate and verify every external URL before publishing or sharing the site.
+Edit `src/data/portfolio.ts` to update the profile, career objective, education, achievements, seminars and trainings, skills, projects, and contact details.
 
-**Important:** The current portfolio data contains sample names, contact details, schools, experience, projects, and `example.com` links. The portfolio owner must replace or confirm these values. Do not treat sample content as verified personal information.
+The current profile and academic information are based on the CV supplied by the portfolio owner. Skills and projects are intentionally empty because they were not listed in that CV. Add them only after the owner confirms the details. Review public contact information before publishing.
 
 ## Quality checks
 
