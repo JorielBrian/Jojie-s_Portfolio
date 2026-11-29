@@ -20,7 +20,7 @@ export default function ProjectCard({ p }: { p: Project }) {
           rel="noopener noreferrer"
           className="hover:text-[var(--accent)]"
         >
-          Source code
+          Source code for {p.title}
         </a>
         {p.demo && (
           <a
@@ -29,7 +29,7 @@ export default function ProjectCard({ p }: { p: Project }) {
             rel="noopener noreferrer"
             className="accent hover:underline"
           >
-            Live demo
+            Live demo for {p.title}
           </a>
         )}
       </div>
