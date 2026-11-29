@@ -9,14 +9,28 @@ export default function ProjectCard({ p }: { p: Project }) {
       </div>
       <p className="muted mt-2 flex-1">{p.summary}</p>
       <ul className="mt-4 flex flex-wrap gap-2">
-        {p.stack.map((s) => (
-          <li key={s} className="tag">{s}</li>
+        {p.stack.map((technology) => (
+          <li key={technology} className="tag">{technology}</li>
         ))}
       </ul>
       <div className="mt-5 flex gap-4 text-sm font-semibold">
-        <a href={p.repo} target="_blank" rel="noreferrer" className="hover:text-[var(--accent)]">Source code</a>
+        <a
+          href={p.repo}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-[var(--accent)]"
+        >
+          Source code
+        </a>
         {p.demo && (
-          <a href={p.demo} target="_blank" rel="noreferrer" className="accent hover:underline">Live demo</a>
+          <a
+            href={p.demo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="accent hover:underline"
+          >
+            Live demo
+          </a>
         )}
       </div>
     </article>
