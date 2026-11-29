@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useRef, useState } from "react";
+import { type KeyboardEvent, useRef, useState } from "react";
 import { data } from "../data/portfolio";
 
 const links = [
@@ -17,7 +17,7 @@ export default function Header() {
   const [open, setOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
 
-  function handleNavigationKeyDown(event: React.KeyboardEvent<HTMLElement>) {
+  function handleNavigationKeyDown(event: KeyboardEvent<HTMLElement>) {
     if (event.key === "Escape") {
       setOpen(false);
       menuButtonRef.current?.focus();
