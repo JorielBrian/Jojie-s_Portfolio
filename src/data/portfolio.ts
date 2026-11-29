@@ -1,5 +1,5 @@
 // Verified portfolio information transcribed from Jojie's CV.
-// Skills and projects are intentionally empty because the CV does not list any.
+// Skills were supplied by the portfolio owner; no proficiency levels are stated.
 
 export type SkillLevel = "comfortable" | "learning";
 
@@ -94,7 +94,24 @@ export const data = {
     },
   ],
 
-  skills: [] as { group: string; items: { name: string; level: SkillLevel }[] }[],
+  skills: [
+    {
+      group: "Frontend",
+      items: [
+        { name: "HTML" },
+        { name: "CSS" },
+        { name: "JavaScript" },
+        { name: "React" },
+      ],
+    },
+    {
+      group: "Backend",
+      items: [
+        { name: "PHP" },
+        { name: "Laravel" },
+      ],
+    },
+  ] as { group: string; items: { name: string; level?: SkillLevel }[] }[],
   projects: [] as Project[],
 };
 
