@@ -33,7 +33,7 @@ export default function Header() {
           aria-current={pathname === "/" ? "page" : undefined}
           onClick={() => setOpen(false)}
         >
-          {data.person.name}
+          {data.person.name.replace(" G.", "")}
         </Link>
 
         <button
