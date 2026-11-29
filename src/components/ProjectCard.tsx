@@ -1,4 +1,4 @@
-import type { Project } from "../../public/data";
+import type { Project } from "../data/portfolio";
 
 export default function ProjectCard({ p }: { p: Project }) {
   return (

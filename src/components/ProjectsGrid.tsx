@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import ProjectCard from "./ProjectCard";
-import type { Project } from "../../public/data";
+import type { Project } from "../data/portfolio";
 
 export default function ProjectsGrid({ projects }: { projects: Project[] }) {
   const categories = useMemo(() => ["All", ...Array.from(new Set(projects.map((p) => p.category)))], [projects]);

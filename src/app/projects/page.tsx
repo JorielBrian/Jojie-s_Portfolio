@@ -1,6 +1,6 @@
 import PageHeading from "../../components/PageHeading";
 import ProjectsGrid from "../../components/ProjectsGrid";
-import { data } from "../../../public/data";
+import { data } from "../../data/portfolio";
 
 export const metadata = { title: "Projects" };
 

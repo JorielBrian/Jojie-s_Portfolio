@@ -1,4 +1,4 @@
-// Dummy data for the frontend-only version. Replace with real content or an API later.
+// Portfolio content. Keep placeholder values clearly marked until verified by the portfolio owner.
 
 export type SkillLevel = "comfortable" | "learning";
 

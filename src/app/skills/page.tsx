@@ -1,5 +1,5 @@
 import PageHeading from "../../components/PageHeading";
-import { data } from "../../../public/data";
+import { data } from "../../data/portfolio";
 
 export const metadata = { title: "Skills" };
 
